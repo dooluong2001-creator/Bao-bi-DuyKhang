@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<!-- saved from url=(0263)file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao</title>
+  <link href="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/css2" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #0D47A1;
+      --primary-light: #1565C0;
+      --primary-dark: #0A2E6B;
+      --accent: #F57C00;
+      --accent-light: #FF9800;
+      --surface: #F4F7FB;
+      --white: #ffffff;
+      --text-dark: #1A2340;
+      --text-mid: #4A5568;
+      --text-light: #718096;
+      --border: #E2E8F0;
+      --green: #2E7D32;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    /* ── TOPBAR ── */
+    .topbar {
+      background: var(--primary-dark);
+      color: #CBD5E0;
+      font-size: 13px;
+      padding: 7px 0;
+    }
+    .topbar-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 24px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+    .topbar a { color: #CBD5E0; text-decoration: none; }
+    .topbar a:hover { color: var(--accent-light); }
+    .topbar-right { display: flex; gap: 20px; align-items: center; }
+    .topbar-right span { display: flex; align-items: center; gap: 6px; }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 12px rgba(13,71,161,.08);
+    }
+    .header-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 24px;
+      display: flex; align-items: center; justify-content: space-between; height: 72px;
+    }
+    .logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .logo-icon {
+      width: 48px; height: 48px; border-radius: 10px;
+      background: var(--primary); display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 800; color: white; letter-spacing: -1px;
+    }
+    .logo-text { line-height: 1.2; }
+    .logo-name { font-size: 18px; font-weight: 700; color: var(--primary); }
+    .logo-sub { font-size: 11px; color: var(--text-light); letter-spacing: .5px; text-transform: uppercase; }
+
+    nav { display: flex; align-items: center; gap: 4px; }
+    nav a {
+      padding: 8px 14px; border-radius: 8px; font-size: 14px; font-weight: 500;
+      color: var(--text-dark); text-decoration: none; transition: .15s;
+      position: relative;
+    }
+    nav a:hover, nav a.active { background: var(--surface); color: var(--primary); }
+
+    .nav-dropdown { position: relative; }
+    .nav-dropdown > a::after { content: ' ▾'; font-size: 10px; }
+    .dropdown-menu {
+      display: none; position: absolute; top: calc(100% + 6px); left: 0;
+      background: white; border: 1px solid var(--border); border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(0,0,0,.12); min-width: 220px; padding: 8px;
+      z-index: 200;
+    }
+    .nav-dropdown:hover .dropdown-menu { display: block; }
+    .dropdown-menu a {
+      display: block; padding: 8px 14px; font-size: 13px; border-radius: 8px;
+      color: var(--text-mid); white-space: nowrap;
+    }
+    .dropdown-menu a:hover { background: var(--surface); color: var(--primary); }
+
+    .header-cta {
+      background: var(--accent); color: white; padding: 10px 20px; border-radius: 8px;
+      font-size: 14px; font-weight: 600; text-decoration: none; transition: .15s;
+      white-space: nowrap;
+    }
+    .header-cta:hover { background: #E65100; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, #1976D2 100%);
+      padding: 80px 24px 100px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: -40%; right: -10%; width: 700px; height: 700px;
+      border-radius: 50%; background: rgba(255,255,255,.04);
+    }
+    .hero::after {
+      content: '';
+      position: absolute; bottom: -30%; left: -5%; width: 500px; height: 500px;
+      border-radius: 50%; background: rgba(255,255,255,.03);
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+      position: relative; z-index: 2;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
+      color: #90CAF9; padding: 6px 16px; border-radius: 100px; font-size: 13px;
+      font-weight: 500; margin-bottom: 20px;
+    }
+    .hero-badge span { width: 7px; height: 7px; background: var(--accent-light); border-radius: 50%; }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 48px); font-weight: 800; color: white; line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .hero h1 em { color: var(--accent-light); font-style: normal; }
+    .hero p { color: #B0C4DE; font-size: 17px; line-height: 1.7; margin-bottom: 36px; max-width: 480px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--accent); color: white; padding: 14px 28px; border-radius: 10px;
+      font-size: 15px; font-weight: 600; text-decoration: none; transition: .2s;
+      box-shadow: 0 4px 16px rgba(245,124,0,.4);
+    }
+    .btn-primary:hover { background: #E65100; transform: translateY(-1px); }
+    .btn-ghost {
+      border: 1.5px solid rgba(255,255,255,.4); color: white; padding: 14px 28px;
+      border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none;
+      transition: .2s; backdrop-filter: blur(4px);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,.1); }
+
+    .hero-stats {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .stat-card {
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);
+      backdrop-filter: blur(8px); border-radius: 16px; padding: 24px;
+      text-align: center;
+    }
+    .stat-number { font-size: 36px; font-weight: 800; color: white; }
+    .stat-label { font-size: 13px; color: #90CAF9; margin-top: 4px; }
+
+    .hero-certs {
+      grid-column: 1 / -1;
+      display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+      padding-top: 28px; border-top: 1px solid rgba(255,255,255,.1);
+    }
+    .cert-badge {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);
+      color: white; padding: 8px 16px; border-radius: 100px; font-size: 12px; font-weight: 600;
+    }
+    .cert-badge svg { width: 16px; height: 16px; fill: #4CAF50; }
+
+    /* ── SECTIONS ── */
+    section { padding: 72px 24px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-tag {
+      display: inline-block; background: #E3F2FD; color: var(--primary);
+      font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 100px; margin-bottom: 12px;
+    }
+    .section-title { font-size: clamp(24px, 3vw, 36px); font-weight: 800; color: var(--text-dark); margin-bottom: 12px; }
+    .section-sub { font-size: 16px; color: var(--text-mid); max-width: 560px; margin-bottom: 48px; }
+
+    /* ── WHY US ── */
+    .why { background: var(--surface); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .why-card {
+      background: white; border-radius: 16px; padding: 32px;
+      border: 1px solid var(--border); transition: .2s;
+    }
+    .why-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(13,71,161,.1); }
+    .why-icon {
+      width: 56px; height: 56px; border-radius: 14px; margin-bottom: 20px;
+      display: flex; align-items: center; justify-content: center; font-size: 26px;
+    }
+    .why-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 14px; color: var(--text-mid); line-height: 1.65; }
+
+    /* ── PRODUCTS ── */
+    .product-cats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
+    .cat-btn {
+      padding: 8px 18px; border-radius: 100px; font-size: 13px; font-weight: 500;
+      border: 1.5px solid var(--border); background: white; cursor: pointer;
+      transition: .15s; color: var(--text-mid);
+    }
+    .cat-btn.active, .cat-btn:hover { background: var(--primary); color: white; border-color: var(--primary); }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+    .product-card {
+      background: white; border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; transition: .2s; cursor: pointer;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(13,71,161,.12); border-color: var(--primary); }
+    .product-img {
+      aspect-ratio: 1; background: var(--surface);
+      display: flex; align-items: center; justify-content: center; font-size: 42px;
+      overflow: hidden; position: relative;
+    }
+    .product-img img { width: 100%; height: 100%; object-fit: cover; }
+    .product-info { padding: 14px; }
+    .product-info h4 { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 6px; line-height: 1.4; }
+    .product-link {
+      font-size: 12px; color: var(--primary); font-weight: 500; text-decoration: none;
+      display: flex; align-items: center; gap: 4px;
+    }
+    .product-link:hover { text-decoration: underline; }
+    .view-more-btn {
+      display: block; margin: 36px auto 0;
+      background: var(--primary); color: white; padding: 14px 36px; border-radius: 10px;
+      font-size: 15px; font-weight: 600; text-decoration: none; text-align: center;
+      max-width: 240px; transition: .2s;
+    }
+    .view-more-btn:hover { background: var(--primary-light); transform: translateY(-1px); }
+
+    /* ── ABOUT ── */
+    .about { background: var(--surface); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-visual {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      border-radius: 24px; padding: 48px; color: white; position: relative; overflow: hidden;
+    }
+    .about-visual::after {
+      content: ''; position: absolute; bottom: -30px; right: -30px;
+      width: 200px; height: 200px; border-radius: 50%;
+      background: rgba(255,255,255,.06);
+    }
+    .about-visual h2 { font-size: 26px; font-weight: 800; margin-bottom: 16px; }
+    .about-visual p { font-size: 15px; color: #B0C4DE; line-height: 1.7; margin-bottom: 24px; }
+    .about-clients { display: flex; gap: 10px; flex-wrap: wrap; }
+    .client-tag {
+      background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.2);
+      color: white; padding: 6px 14px; border-radius: 100px; font-size: 13px; font-weight: 500;
+    }
+    .about-content .section-tag { margin-bottom: 12px; }
+    .about-content .section-title { margin-bottom: 16px; }
+    .about-list { list-style: none; display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+    .about-list li {
+      display: flex; align-items: flex-start; gap: 14px;
+      font-size: 15px; color: var(--text-mid);
+    }
+    .check-icon {
+      min-width: 24px; height: 24px; background: #E8F5E9; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--green);
+    }
+    .about-cta { margin-top: 32px; }
+
+    /* ── CERTIFICATIONS ── */
+    .certs { background: var(--primary-dark); padding: 56px 24px; }
+    .certs-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; }
+    .certs-title { color: white; font-size: 22px; font-weight: 700; }
+    .certs-grid { display: flex; gap: 16px; flex-wrap: wrap; }
+    .cert-card {
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);
+      border-radius: 14px; padding: 20px 28px; text-align: center; color: white;
+    }
+    .cert-card .cert-name { font-size: 16px; font-weight: 700; }
+    .cert-card .cert-desc { font-size: 12px; color: #90CAF9; margin-top: 4px; }
+
+    /* ── CONTACT ── */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .contact-card {
+      background: var(--surface); border-radius: 20px; padding: 36px;
+      border: 1px solid var(--border);
+    }
+    .contact-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 24px; color: var(--primary); }
+    .contact-item { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+    .contact-icon {
+      min-width: 42px; height: 42px; border-radius: 10px; background: var(--primary);
+      display: flex; align-items: center; justify-content: center; font-size: 18px; color: white;
+    }
+    .contact-label { font-size: 12px; color: var(--text-light); font-weight: 500; text-transform: uppercase; letter-spacing: .5px; }
+    .contact-value { font-size: 15px; color: var(--text-dark); font-weight: 600; margin-top: 2px; }
+    .contact-value a { color: var(--primary); text-decoration: none; }
+    .contact-value a:hover { text-decoration: underline; }
+
+    .contact-form { display: flex; flex-direction: column; gap: 16px; }
+    .contact-form input, .contact-form textarea, .contact-form select {
+      width: 100%; padding: 12px 16px; border: 1.5px solid var(--border);
+      border-radius: 10px; font-size: 14px; font-family: inherit; background: white;
+      color: var(--text-dark); outline: none; transition: .15s;
+    }
+    .contact-form input:focus, .contact-form textarea:focus { border-color: var(--primary); }
+    .contact-form textarea { resize: vertical; min-height: 120px; }
+    .contact-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .submit-btn {
+      background: var(--primary); color: white; padding: 14px; border: none;
+      border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer;
+      transition: .15s; font-family: inherit;
+    }
+    .submit-btn:hover { background: var(--primary-light); }
+
+    /* ── FOOTER ── */
+    footer { background: #0D1B3E; color: #8899BB; }
+    .footer-main { max-width: 1200px; margin: 0 auto; padding: 60px 24px 40px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+    .footer-brand { }
+    .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .footer-logo-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: 800; }
+    .footer-logo-name { color: white; font-size: 17px; font-weight: 700; }
+    .footer-desc { font-size: 14px; line-height: 1.7; color: #8899BB; max-width: 280px; }
+    .footer-social { display: flex; gap: 10px; margin-top: 20px; }
+    .social-btn { width: 38px; height: 38px; border-radius: 8px; background: rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; font-size: 16px; text-decoration: none; transition: .15s; }
+    .social-btn:hover { background: var(--primary); }
+
+    .footer-col h4 { color: white; font-size: 14px; font-weight: 700; margin-bottom: 16px; letter-spacing: .3px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { color: #8899BB; text-decoration: none; font-size: 13px; transition: .15s; }
+    .footer-col ul li a:hover { color: white; }
+
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.07); }
+    .footer-bottom-inner { max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 13px; }
+
+    /* ── FLOATING CONTACT ── */
+    .floating-contact { position: fixed; right: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 10px; z-index: 999; }
+    .float-btn {
+      width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 22px; color: white; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+      transition: .2s;
+    }
+    .float-btn:hover { transform: scale(1.1); }
+    .float-zalo { background: #0068FF; }
+    .float-phone { background: var(--green); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-stats { display: none; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .footer-main { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      nav { display: none; }
+      .footer-main { grid-template-columns: 1fr; }
+      .contact-form .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>📍 Ấp Rừng Sến, Xã Đức Lập, Tỉnh Tây Ninh, Việt Nam</span>
+    <div class="topbar-right">
+      <span>📧 <a href="mailto:bbduykhang@gmail.com">bbduykhang@gmail.com</a></span>
+      <span>📞 <a href="tel:0916883743">0916 883 743</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#" class="logo">
+      <div class="logo-icon">DK</div>
+      <div class="logo-text">
+        <div class="logo-name">Bao Bì Duy Khang</div>
+        <div class="logo-sub">Nhà sản xuất bao bì nhựa</div>
+      </div>
+    </a>
+    <nav>
+      <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#" class="active">Trang chủ</a>
+      <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#about">Giới thiệu</a>
+      <div class="nav-dropdown">
+        <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#products">Sản phẩm</a>
+        <div class="dropdown-menu">
+          <a href="https://duykhang.vn/mang-in-gia-cong" target="_blank">Màng in gia công</a>
+          <a href="https://duykhang.vn/bao-bi-thuc-pham-hcm" target="_blank">Bao bì thực phẩm</a>
+          <a href="https://duykhang.vn/bao-bi-phan-bon" target="_blank">Bao bì phân bón</a>
+          <a href="https://duykhang.vn/bao-bi-nong-san" target="_blank">Bao bì nông sản</a>
+          <a href="https://duykhang.vn/tui-zipper" target="_blank">Túi Zipper</a>
+          <a href="https://duykhang.vn/tui-hut-chan-khong" target="_blank">Túi hút chân không</a>
+          <a href="https://duykhang.vn/mang-bopp" target="_blank">Màng BOPP</a>
+          <a href="https://duykhang.vn/san-pham" target="_blank">Xem tất cả →</a>
+        </div>
+      </div>
+      <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#certs">Chứng nhận</a>
+      <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#contact">Liên hệ</a>
+    </nav>
+    <a href="tel:0916883743" class="header-cta">📞 0916 883 743</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span></span> ISO 9001:2015 &amp; ISO 45001:2018 Certified</div>
+      <h1>Nhà Sản Xuất <em>Bao Bì Nhựa</em><br>Chất Lượng Cao</h1>
+      <p>Công ty TNHH Bao Bì Duy Khang chuyên in ấn – sản xuất bao bì cho thực phẩm, nông sản, hạt giống, mỹ phẩm... với công nghệ hiện đại và tiêu chuẩn quốc tế.</p>
+      <div class="hero-actions">
+        <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#products" class="btn-primary">Xem sản phẩm</a>
+        <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#contact" class="btn-ghost">Liên hệ báo giá</a>
+      </div>
+    </div>
+    <div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-number">20+</div>
+          <div class="stat-label">Loại sản phẩm</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Thị trường quốc tế</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Chứng nhận ISO</div>
+        </div>
+        <div class="stat-card" style="grid-column: span 3;">
+          <div style="font-size:15px; color:#90CAF9; font-weight:500;">Đối tác quốc tế</div>
+          <div style="display:flex; gap:10px; justify-content:center; margin-top:12px; flex-wrap:wrap;">
+            <span style="background:rgba(255,255,255,.15); color:white; padding:6px 16px; border-radius:100px; font-size:13px; font-weight:600;">🇦🇺 Úc</span>
+            <span style="background:rgba(255,255,255,.15); color:white; padding:6px 16px; border-radius:100px; font-size:13px; font-weight:600;">🇺🇸 Mỹ</span>
+            <span style="background:rgba(255,255,255,.15); color:white; padding:6px 16px; border-radius:100px; font-size:13px; font-weight:600;">🇨🇦 Canada</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-certs">
+      <span style="color:#90CAF9; font-size:13px; font-weight:600;">CHỨNG NHẬN:</span>
+      <div class="cert-badge">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"></path></svg>
+        ISO 9001:2015
+      </div>
+      <div class="cert-badge">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"></path></svg>
+        ISO 45001:2018
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container">
+    <div class="section-tag">TẠI SAO CHỌN CHÚNG TÔI</div>
+    <h2 class="section-title">Cam kết chất lượng &amp; uy tín</h2>
+    <p class="section-sub">Hơn nhiều năm kinh nghiệm trong ngành bao bì, chúng tôi tự hào cung cấp giải pháp đóng gói toàn diện cho doanh nghiệp.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon" style="background:#E3F2FD;">🏭</div>
+        <h3>Công nghệ in hiện đại</h3>
+        <p>Trang bị máy móc nhập khẩu, công nghệ in ống đồng và ghép màng tiên tiến cho ra sản phẩm sắc nét, bền đẹp.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:#E8F5E9;">✅</div>
+        <h3>Đạt chuẩn quốc tế</h3>
+        <p>Đạt chứng nhận ISO 9001:2015 về quản lý chất lượng và ISO 45001:2018 về an toàn lao động.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:#FFF3E0;">🎨</div>
+        <h3>Thiết kế theo yêu cầu</h3>
+        <p>Đội ngũ thiết kế chuyên nghiệp, tư vấn và thực hiện bao bì phù hợp thương hiệu của từng khách hàng.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:#F3E5F5;">🌏</div>
+        <h3>Xuất khẩu quốc tế</h3>
+        <p>Đã hợp tác thành công với đối tác tại Úc, Mỹ và Canada – khẳng định chất lượng đạt tiêu chuẩn quốc tế.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <div class="section-tag">SẢN PHẨM</div>
+    <h2 class="section-title">Danh mục sản phẩm</h2>
+    <p class="section-sub">Đa dạng loại bao bì cho mọi ngành hàng – thực phẩm, nông sản, hóa chất, mỹ phẩm và nhiều hơn nữa.</p>
+
+    <div class="product-cats">
+      <button class="cat-btn active">Tất cả</button>
+      <button class="cat-btn">Thực phẩm</button>
+      <button class="cat-btn">Nông sản</button>
+      <button class="cat-btn">Túi chuyên dụng</button>
+      <button class="cat-btn">Màng cuộn</button>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/21-5222.jpeg" alt="Màng BOPP" onerror="this.style.display=&#39;none&#39;"><span style="display:none;font-size:36px">📦</span></div>
+        <div class="product-info"><h4>Màng BOPP</h4><a class="product-link" href="https://duykhang.vn/mang-bopp" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-dung-trai-cay-1-3162.png" alt="Túi trái cây" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Túi Đựng Trái Cây</h4><a class="product-link" href="https://duykhang.vn/tui-trai-cay" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-ep-3-bien-1058.png" alt="Túi ép 3 biên" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Túi Ép 3 Biên</h4><a class="product-link" href="https://duykhang.vn/tui-ep-3-bien" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-ghep-phuc-hop-1-6012.png" alt="Túi đựng hạt chia" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Túi Đựng Hạt</h4><a class="product-link" href="https://duykhang.vn/tui-dung-hat-bi" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-tra-xep-hong-lung-lech-5414.png" alt="Bao bì trà" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Bao Bì Đựng Trà</h4><a class="product-link" href="https://duykhang.vn/bao-bi-dung-tra" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-zipper-dung-hat-2559.png" alt="Túi Zipper" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Túi Zipper</h4><a class="product-link" href="https://duykhang.vn/tui-zipper" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/38-5908.png" alt="Túi hút chân không" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Túi Hút Chân Không</h4><a class="product-link" href="https://duykhang.vn/tui-hut-chan-khong" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-banh-7311.png" alt="Bao bì bánh kẹo" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Bao Bì Bánh Kẹo</h4><a class="product-link" href="https://duykhang.vn/bao-bi-banh-keo" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/tui-phan-1853.png" alt="Bao bì phân bón" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Bao Bì Phân Bón</h4><a class="product-link" href="https://duykhang.vn/bao-bi-phan-bon" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/mang-cuon-keo-1665.png" alt="Màng đóng gói cuộn" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Màng Đóng Gói Cuộn</h4><a class="product-link" href="https://duykhang.vn/bao-bi-dang-cuon" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/maketing-chan-ga-7630.png" alt="Bao bì thực phẩm" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Bao Bì Thực Phẩm</h4><a class="product-link" href="https://duykhang.vn/bao-bi-thuc-pham-hcm" target="_blank">Xem chi tiết →</a></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="./Bao Bì Duy Khang – Nhà Sản Xuất Bao Bì Nhựa Chất Lượng Cao_files/68-1523.png" alt="Bao bì hạt giống" onerror="this.style.display=&#39;none&#39;"></div>
+        <div class="product-info"><h4>Bao Bì Hạt Giống</h4><a class="product-link" href="https://duykhang.vn/bao-bi-hat-giong" target="_blank">Xem chi tiết →</a></div>
+      </div>
+    </div>
+
+    <a href="https://duykhang.vn/san-pham" target="_blank" class="view-more-btn">Xem tất cả sản phẩm</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <h2>Công ty TNHH Bao Bì Duy Khang</h2>
+        <p>Chuyên in ấn và sản xuất bao bì chất lượng cao phục vụ thị trường trong nước và xuất khẩu sang các thị trường quốc tế khó tính.</p>
+        <div style="margin-bottom:16px; font-size:13px; color:#90CAF9; font-weight:600; letter-spacing:.5px;">ĐỐI TÁC QUỐC TẾ</div>
+        <div class="about-clients">
+          <span class="client-tag">🇦🇺 Úc (Australia)</span>
+          <span class="client-tag">🇺🇸 Mỹ (USA)</span>
+          <span class="client-tag">🇨🇦 Canada</span>
+        </div>
+        <div style="margin-top:32px; padding-top:24px; border-top:1px solid rgba(255,255,255,.15); display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div>
+            <div style="font-size:28px; font-weight:800; color:white;">20+</div>
+            <div style="font-size:13px; color:#90CAF9; margin-top:4px;">Dòng sản phẩm</div>
+          </div>
+          <div>
+            <div style="font-size:28px; font-weight:800; color:white;">10+</div>
+            <div style="font-size:13px; color:#90CAF9; margin-top:4px;">Năm kinh nghiệm</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-tag">VỀ CHÚNG TÔI</div>
+        <h2 class="section-title">Giải pháp bao bì toàn diện cho doanh nghiệp</h2>
+        <p style="color:var(--text-mid); font-size:15px; line-height:1.75;">Kính chào Quý khách hàng! Công ty Bao Bì Duy Khang là công ty chuyên in ấn – sản xuất bao bì chất lượng cao dùng cho thực phẩm, hàng may mặc, nông sản, hạt giống, mỹ phẩm... và đã hợp tác với một số đối tác quốc tế như Úc, Mỹ, Canada.</p>
+        <ul class="about-list">
+          <li><span class="check-icon">✓</span><div>Sản xuất bao bì theo yêu cầu kích thước, màu sắc và thiết kế riêng của từng khách hàng</div></li>
+          <li><span class="check-icon">✓</span><div>Vật liệu đạt chuẩn an toàn thực phẩm, không gây hại cho sức khỏe người dùng</div></li>
+          <li><span class="check-icon">✓</span><div>Quy trình sản xuất hiện đại, kiểm soát chất lượng chặt chẽ theo tiêu chuẩn ISO</div></li>
+          <li><span class="check-icon">✓</span><div>Giao hàng nhanh chóng, hỗ trợ tư vấn 24/7 qua Zalo, điện thoại và email</div></li>
+        </ul>
+        <div class="about-cta">
+          <a href="file:///C:/Users/Hi/AppData/Local/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/local-agent-mode-sessions/7815faec-6764-4a40-a76e-667b39dc756a/eaf0cdd1-2c6d-46e2-8b62-ec2c7f236352/local_82d40240-8b7f-4570-92bd-da50080f0a8d/outputs/duykhang-redesign.html#contact" class="btn-primary" style="display:inline-block; padding:13px 28px; text-decoration:none; border-radius:10px; background:var(--primary); color:white; font-size:15px; font-weight:600;">Liên hệ tư vấn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<div id="certs" class="certs">
+  <div class="certs-inner">
+    <div class="certs-title">🏅 Chứng nhận chất lượng quốc tế</div>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-name">ISO 9001:2015</div>
+        <div class="cert-desc">Hệ thống quản lý chất lượng</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ISO 45001:2018</div>
+        <div class="cert-desc">An toàn và sức khỏe nghề nghiệp</div>
+      </div>
+    </div>
+    <a href="https://duykhang.vn/chung-nhan" target="_blank" style="color:#90CAF9; font-size:14px; text-decoration:none; border-bottom:1px solid rgba(144,202,249,.4);">Xem chứng nhận →</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-tag">LIÊN HỆ</div>
+    <h2 class="section-title">Báo giá &amp; Tư vấn miễn phí</h2>
+    <p class="section-sub">Liên hệ ngay để được tư vấn giải pháp bao bì phù hợp và báo giá tốt nhất.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Thông tin liên hệ</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Địa chỉ</div>
+            <div class="contact-value">Ấp Rừng Sến, Xã Đức Lập, Tỉnh Tây Ninh, Việt Nam</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Hotline</div>
+            <div class="contact-value"><a href="tel:0916883743">0916 883 743</a> | <a href="tel:0903121968">0903 121 968</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-label">Zalo</div>
+            <div class="contact-value">
+              <a href="https://zalo.me/0916883743" target="_blank">0916 883 743</a> |
+              <a href="https://zalo.me/0903083743" target="_blank">0903 083 743</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:bbduykhang@gmail.com">bbduykhang@gmail.com</a><br><a href="mailto:kinhdoanh@baobiduykhang.com">kinhdoanh@baobiduykhang.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <div class="contact-label">Website</div>
+            <div class="contact-value"><a href="https://duykhang.vn/" target="_blank">duykhang.vn</a> | <a href="https://baobiduykhang.com/" target="_blank">baobiduykhang.com</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <h3>Gửi yêu cầu báo giá</h3>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert(&#39;Cảm ơn! Chúng tôi sẽ liên hệ lại sớm nhất.&#39;)">
+          <div class="form-row">
+            <input type="text" placeholder="Họ và tên *" required="">
+            <input type="tel" placeholder="Số điện thoại *" required="">
+          </div>
+          <input type="email" placeholder="Địa chỉ email">
+          <select>
+            <option value="">-- Loại sản phẩm cần báo giá --</option>
+            <option>Màng in gia công</option>
+            <option>Bao bì thực phẩm</option>
+            <option>Bao bì nông sản / hạt giống</option>
+            <option>Túi Zipper</option>
+            <option>Túi hút chân không</option>
+            <option>Màng BOPP</option>
+            <option>Bao bì phân bón</option>
+            <option>Khác</option>
+          </select>
+          <textarea placeholder="Mô tả yêu cầu (kích thước, số lượng, chất liệu...)"></textarea>
+          <button type="submit" class="submit-btn">Gửi yêu cầu báo giá</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-icon">DK</div>
+        <div class="footer-logo-name">Bao Bì Duy Khang</div>
+      </div>
+      <p class="footer-desc">Công ty TNHH Bao Bì Duy Khang – Chuyên sản xuất bao bì nhựa chất lượng cao cho thị trường trong nước và quốc tế.</p>
+      <div class="footer-social">
+        <a href="https://zalo.me/0916883743" target="_blank" class="float-btn float-zalo" style="width:36px;height:36px;font-size:16px;">Z</a>
+        <a href="tel:0916883743" class="social-btn">📞</a>
+        <a href="mailto:bbduykhang@gmail.com" class="social-btn">✉️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Sản phẩm</h4>
+      <ul>
+        <li><a href="https://duykhang.vn/mang-in-gia-cong" target="_blank">Màng in gia công</a></li>
+        <li><a href="https://duykhang.vn/bao-bi-thuc-pham-hcm" target="_blank">Bao bì thực phẩm</a></li>
+        <li><a href="https://duykhang.vn/bao-bi-nong-san" target="_blank">Bao bì nông sản</a></li>
+        <li><a href="https://duykhang.vn/tui-zipper" target="_blank">Túi Zipper</a></li>
+        <li><a href="https://duykhang.vn/mang-bopp" target="_blank">Màng BOPP</a></li>
+        <li><a href="https://duykhang.vn/san-pham" target="_blank">Xem tất cả →</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Thông tin</h4>
+      <ul>
+        <li><a href="https://duykhang.vn/gioi-thieu" target="_blank">Giới thiệu</a></li>
+        <li><a href="https://duykhang.vn/chung-nhan" target="_blank">Chứng nhận ISO</a></li>
+        <li><a href="https://duykhang.vn/video" target="_blank">Video sản xuất</a></li>
+        <li><a href="https://duykhang.vn/tin-tuc-chuyen-nganh" target="_blank">Tin tức ngành</a></li>
+        <li><a href="https://duykhang.vn/cau-hoi-thuong-gap" target="_blank">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Liên hệ</h4>
+      <ul>
+        <li><a href="tel:0916883743">📞 0916 883 743</a></li>
+        <li><a href="tel:0903121968">📞 0903 121 968</a></li>
+        <li><a href="https://zalo.me/0916883743" target="_blank">💬 Zalo: 0916 883 743</a></li>
+        <li><a href="mailto:bbduykhang@gmail.com">✉️ bbduykhang@gmail.com</a></li>
+        <li><a href="https://duykhang.vn/lien-he" target="_blank">🗺️ Tây Ninh, Việt Nam</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <span>© 2024 Công ty TNHH Bao Bì Duy Khang. All rights reserved.</span>
+      <span>Thiết kế bao bì nhựa chất lượng cao · ISO 9001:2015 · ISO 45001:2018</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-contact">
+  <a href="https://zalo.me/0916883743" target="_blank" class="float-btn float-zalo" title="Chat Zalo">💬</a>
+  <a href="tel:0916883743" class="float-btn float-phone" title="Gọi ngay">📞</a>
+</div>
+
+<script>
+  // Category filter (cosmetic)
+  document.querySelectorAll('.cat-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // Fix broken images
+  document.querySelectorAll('.product-img img').forEach(img => {
+    img.onerror = function() {
+      this.style.display = 'none';
+      const span = this.parentElement.querySelector('span');
+      if (span) span.style.display = 'block';
+      else this.parentElement.innerHTML += '<span style="font-size:36px">📦</span>';
+    };
+  });
+</script>
+
+
+</body></html>
